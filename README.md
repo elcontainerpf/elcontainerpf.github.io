@@ -11,7 +11,7 @@ Sitio estático de la tienda online **El Container PF** (125 páginas), publicad
 
 ## Datos
 
-El repositorio es privado y **no incluye** costos de compra, facturas, el cuadro de precios en Excel
+El repositorio es público y **no incluye** costos de compra, facturas, el cuadro de precios en Excel
 ni las herramientas de generación: esos archivos son internos y se manejan aparte.
 
 Los precios mostrados son **referenciales** hasta confirmar el flete del envío (HAWB VEA0402335898)
