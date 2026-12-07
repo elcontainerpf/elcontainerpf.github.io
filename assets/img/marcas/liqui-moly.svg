@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 90" role="img" aria-label="Liqui Moly">
+  <rect x="6" y="22" width="46" height="46" rx="13" fill="#d32029"/>
+  <path d="M19 36h20v7H19zM19 47h13v6H19z" fill="#111111"/>
+  <text x="66" y="57" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#d32029" letter-spacing="0.5">LIQUI MOLY</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 313 90" role="img" aria-label="Chevron">
+  <rect x="6" y="22" width="46" height="46" rx="13" fill="#0a4d8c"/>
+  <path d="M19 36h20v7H19zM19 47h13v6H19z" fill="#e4002b"/>
+  <text x="66" y="57" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0a4d8c" letter-spacing="0.5">CHEVRON</text>
+</svg>

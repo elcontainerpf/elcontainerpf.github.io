@@ -1,0 +1,153 @@
+{
+  "tienda": "El Container PF",
+  "nombre_legal": "El Container PF",
+  "rif": "J-40123456-7",
+  "ciudad": "Caracas",
+  "direccion": "Zona comercial, Caracas, Distrito Capital",
+  "horario": "Lunes a sábado de 9:00 a.m. a 7:00 p.m.",
+  "whatsapp": "584121234567",
+  "whatsapp_visible": "+58 412 123 4567",
+  "email": "hola@elcontainerpf.ve",
+  "instagram": "https://www.instagram.com/elcontainerpf/",
+  "tiktok": "https://www.tiktok.com/@elcontainerpf",
+  "facebook": "https://www.facebook.com/elcontainerpf",
+  "moneda": "USD",
+  "simbolo": "$",
+  "umbral_envio_gratis": 50,
+  "en_construccion": true,
+  "garantia_dias": 30,
+  "devolucion_dias": 30,
+  "couriers": [
+    "MRW",
+    "Zoom",
+    "Tealca",
+    "Domesa"
+  ],
+  "metodos_pago": [
+    {
+      "nombre": "Pago Móvil",
+      "detalle": "Bolívares, transferencia inmediata a tasa del día"
+    },
+    {
+      "nombre": "Zelle",
+      "detalle": "Pago en dólares en 5 minutos"
+    },
+    {
+      "nombre": "Transferencia",
+      "detalle": "Bancaria nacional, en bolívares o divisas"
+    },
+    {
+      "nombre": "Binance Pay / USDT",
+      "detalle": "Cripto estable para compras grandes"
+    },
+    {
+      "nombre": "Efectivo en USD",
+      "detalle": "Contra entrega en zonas con delivery"
+    },
+    {
+      "nombre": "Cashea",
+      "detalle": "Pago en cuotas con afinación de comercio"
+    }
+  ],
+  "estados": [
+    {
+      "estado": "Distrito Capital y Miranda",
+      "ciudad": "Caracas, Los Teques, Guarenas, Guatire",
+      "courier": "Delivery propio / MRW",
+      "tiempo": "24 horas",
+      "tipo": "delivery",
+      "tarifa": 3
+    },
+    {
+      "estado": "Carabobo",
+      "ciudad": "Valencia, Maracay, Puerto Cabello",
+      "courier": "MRW / Zoom",
+      "tiempo": "24 - 48 horas",
+      "tipo": "delivery",
+      "tarifa": 3
+    },
+    {
+      "estado": "Zulia",
+      "ciudad": "Maracaibo, Cabimas",
+      "courier": "Zoom / Domesa",
+      "tiempo": "2 - 4 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Lara",
+      "ciudad": "Barquisimeto",
+      "courier": "MRW / Domesa",
+      "tiempo": "2 - 4 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Táchira",
+      "ciudad": "San Cristóbal",
+      "courier": "Domesa / MRW",
+      "tiempo": "2 - 4 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Mérida",
+      "ciudad": "Mérida, El Vigía",
+      "courier": "Zoom / MRW",
+      "tiempo": "2 - 5 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Monagas y Anzoátegui",
+      "ciudad": "Maturín, Barcelona, Puerto La Cruz",
+      "courier": "MRW / Zoom",
+      "tiempo": "2 - 5 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Bolívar y Delta Amacuro",
+      "ciudad": "Ciudad Guayana, Tucupita",
+      "courier": "MRW / Domesa",
+      "tiempo": "3 - 5 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Portuguesa y Yaracuy",
+      "ciudad": "Guanare, San Felipe",
+      "courier": "MRW / Domesa",
+      "tiempo": "2 - 5 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    },
+    {
+      "estado": "Sucre y Monagas interior",
+      "ciudad": "Cumaná, Carúpano",
+      "courier": "Domesa / MRW",
+      "tiempo": "3 - 6 días",
+      "tipo": "encomienda",
+      "tarifa": 7
+    }
+  ],
+  "tasa_bcv": 36.5,
+  "mostrar_bolivares": true,
+  "nicho": "Tienda online general: productos en tendencia de distintos rubros (lubricantes y filtros como primera linea)",
+  "precios_referenciales": true,
+  "catalogo_referencial": true,
+  "pendientes_de_aprobacion": [
+    "Numero de WhatsApp real (hoy hay un numero de ejemplo)",
+    "Correo, RIF y razon social",
+    "Redes sociales reales",
+    "Ciudad base y direccion de despacho",
+    "Datos de cobro de cada metodo de pago",
+    "Precios de venta reales (los del catalogo son referenciales)",
+    "Stock real por referencia",
+    "Fotos reales de cada producto",
+    "Rubros y categorias de la tienda mas alla de lubricantes (el catalogo esta armado sobre la linea de lubricantes)",
+    "Asortimiento de productos en tendencia: nuevo catalogo por rubro"
+  ],
+  "posicionamiento": "Tienda online con productos en tendencia, de excelente utilidad y bajo costo puesto en Venezuela. Delivery 24 horas en Caracas y envios a toda Venezuela.",
+  "precios_calculados_desde_facturas": true
+}
