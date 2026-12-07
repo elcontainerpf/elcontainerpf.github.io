@@ -1,14 +1,35 @@
-# El Container PF
+# El Container PF — tienda online
 
-Sitio estatico de la tienda online El Container PF (125 paginas).
+Sitio estático de la tienda online **El Container PF** (125 páginas), publicado en
+<https://uw4eupuhmjeme.space.mcode.io> y preparado para GitHub Pages desde la rama `main` (raíz del repositorio).
 
-- Se publica con GitHub Pages desde la rama main, en la raiz del repositorio.
-- El catalogo que consume el navegador esta en data/catalogo.json (precios de venta, sin costos de compra).
-- Los precios son referenciales hasta confirmar el flete del envio y la factura de aduana; por eso cada
-  ficha lleva el aviso "Precio referencial - a confirmar".
+## Qué incluye
 
-## Como se actualiza
+- `index.html` y las páginas de categoría, marca, ficha de producto, guías y páginas institucionales.
+- `data/catalogo.json`: catálogo que consume el navegador (precios de venta, **sin costos de compra**).
+- `assets/`: CSS, JS, íconos e imágenes de marca. Los productos sin foto real muestran un placeholder.
 
-El sitio se genera con las herramientas que estan fuera de este repositorio (cuadro de precios en Excel,
-generador del catalogo y validador). Cuando el modelo de precios recalcula, data/catalogo.json
-se regenera y se sube aqui.
+## Datos
+
+El repositorio es privado y **no incluye** costos de compra, facturas, el cuadro de precios en Excel
+ni las herramientas de generación: esos archivos son internos y se manejan aparte.
+
+Los precios mostrados son **referenciales** hasta confirmar el flete del envío (HAWB VEA0402335898)
+y la factura de aduana (SENIAT y agente de aduana); por eso cada ficha lleva el aviso
+«Precio referencial - a confirmar».
+
+## Cómo se actualiza
+
+El sitio se genera con herramientas que viven fuera de este repositorio (cuadro de precios en Excel,
+generador de catálogo y validador). Cuando el modelo recalcula, `data/catalogo.json` se regenera y se sube aquí.
+
+```bash
+git clone <URL-DEL-REPO> elcontainer
+cd elcontainer
+git add -A && git commit -m 'Actualiza el catálogo' && git push
+```
+
+## Publicación
+
+- Hosting actual: <https://uw4eupuhmjeme.space.mcode.io>
+- GitHub Pages: *Settings → Pages → rama `main`, carpeta `/`*.
