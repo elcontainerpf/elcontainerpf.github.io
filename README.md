@@ -1,7 +1,8 @@
 # El Container PF — tienda online
 
-Sitio estático de la tienda online **El Container PF** (125 páginas), publicado en
-<https://uw4eupuhmjeme.space.mcode.io> y preparado para GitHub Pages desde la rama `main` (raíz del repositorio).
+Sitio estático de la tienda online **El Container PF** (125 páginas), publicado en GitHub Pages
+<https://elcontainerpf.github.io/> (raíz del repositorio `elcontainerpf.github.io`) y también en
+<https://uw4eupuhmjeme.space.mcode.io>.
 
 ## Qué incluye
 
