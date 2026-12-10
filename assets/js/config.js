@@ -5,7 +5,7 @@ window.EC_CONFIG = {
  "envioGratis": 50,
  "simbolo": "$",
  "moneda": "USD",
- "tasaBCV": 36.5,
+ "tasaBCV": 938.4037,
  "mostrarBolivares": true,
  "instagram": "https://www.instagram.com/elcontainerpf/",
  "tiktok": "https://www.tiktok.com/@elcontainerpf",

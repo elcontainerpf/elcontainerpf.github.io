@@ -131,7 +131,7 @@
       "tarifa": 7
     }
   ],
-  "tasa_bcv": 36.5,
+  "tasa_bcv": 938.4037,
   "mostrar_bolivares": true,
   "nicho": "Tienda online general: productos en tendencia de distintos rubros (lubricantes y filtros como primera linea)",
   "precios_referenciales": true,
@@ -149,5 +149,6 @@
     "Asortimiento de productos en tendencia: nuevo catalogo por rubro"
   ],
   "posicionamiento": "Tienda online con productos en tendencia, de excelente utilidad y bajo costo puesto en Venezuela. Delivery 24 horas en Caracas y envios a toda Venezuela.",
-  "precios_calculados_desde_facturas": true
+  "precios_calculados_desde_facturas": true,
+  "tasa_bcv_fecha": "10-dic-2026"
 }
