@@ -1,8 +1,8 @@
 # El Container PF — tienda online
 
-Sitio estático de la tienda online **El Container PF** (125 páginas), publicado en GitHub Pages
-<https://elcontainerpf.github.io/> (raíz del repositorio `elcontainerpf.github.io`) y también en
-<https://19jattpy122m5.space.mcode.io>.
+Sitio estático de la tienda online **El Container PF** (125 páginas), publicado en **GitHub Pages**:
+<https://elcontainerpf.github.io/> (raíz del repositorio `elcontainerpf.github.io`).
+Esa es la **URL oficial de la tienda**: se actualiza sola con cada `push`.
 
 ## Qué incluye
 
@@ -32,5 +32,5 @@ git add -A && git commit -m 'Actualiza el catálogo' && git push
 
 ## Publicación
 
-- Hosting actual: <https://19jattpy122m5.space.mcode.io>
+- URL oficial: <https://elcontainerpf.github.io/> (GitHub Pages, sin costo de hosting)
 - GitHub Pages: *Settings → Pages → rama `main`, carpeta `/`*.
